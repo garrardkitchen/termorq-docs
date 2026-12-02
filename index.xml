@@ -567,7 +567,7 @@
  &lt;tbody&gt;
  &lt;tr&gt;
  &lt;td&gt;Overview&lt;/td&gt;
- &lt;td&gt;Server info, instructions, the capabilities from &lt;code&gt;initialize&lt;/code&gt;, and the negotiated protocol version&lt;/td&gt;
+ &lt;td&gt;Server info, instructions, the capabilities from &lt;code&gt;server/discover&lt;/code&gt; (or from &lt;code&gt;initialize&lt;/code&gt; on an older server), and the negotiated protocol version&lt;/td&gt;
  &lt;/tr&gt;
  &lt;tr&gt;
  &lt;td&gt;Tools&lt;/td&gt;
